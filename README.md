@@ -107,3 +107,11 @@ Rafaela Calazans
 
 Projeto desenvolvido para fins acadêmicos e
 composição de portfólio profissional.
+
+## 🌐 Demonstração online
+
+Acesse a aplicação e teste suas funcionalidades diretamente pelo navegador.
+
+[🚀 Acessar Cosmic Cadastro](https://rafaelabeycalazans-wq.github.io/cosmic-cadastro-viacep/)
+
+Não é necessário instalar nenhum programa para utilizar a aplicação.
